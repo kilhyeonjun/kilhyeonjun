@@ -11,10 +11,17 @@
   [![Email](https://img.shields.io/badge/kboxstar@gmail.com-EA4335?style=flat-square&logo=Gmail&logoColor=white)](mailto:kboxstar@gmail.com)
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=LinkedIn&logoColor=white)](https://linkedin.com/in/kilhyeonjun)
 
-  ![Open Source](https://img.shields.io/badge/Open%20Source-9%20Merged%20PRs-2DA44E?style=flat-square)
   ![AI Dev Infra](https://img.shields.io/badge/AI%20Dev%20Infra-0--to--1%20Platform-8B5CF6?style=flat-square)
 
 </div>
+
+## Featured Project · Harness Launcher
+
+[Harness Launcher](https://github.com/kilhyeonjun/harness-launcher) gives each project a named command for Claude Code, Codex, or Kiro on macOS. Check which project a directory selects before starting an agent.
+
+[Try the two-profile demo](https://github.com/kilhyeonjun/harness-launcher-demo#try-the-public-launcher): compare `harness-auto --explain codex` in two registered directories and their unregistered parent. No AI login is needed.
+
+Native Codex uses a project-scoped `CODEX_HOME` for configuration, MCP settings and session history. [Native sign-in remains shared](https://github.com/kilhyeonjun/harness-launcher/blob/main/docs/codex-integration.md#auth-behavior), and skills can include global entries. This is not an account boundary or an OS sandbox.
 
 ## 👋 About Me
 
@@ -54,13 +61,7 @@
 | [대신물류 배차 원장](https://github.com/kilhyeonjun/daesin-logistics-bot-be) | ARM64 배포·복구, singleton 수집, 실제 변경 행과 API 일치 관측 | [운영 사례와 한계](https://career.kilpenguin.com/portfolio/daesin-logistics-bot/) |
 | [콘서트 예약](https://github.com/hhpb-code/hhplus-concert) | 좌석·지갑 경합 범위, 낙관적 락·사용자 단위 분산 락, 공개 부하 보고서 | [코드·테스트 연결](https://career.kilpenguin.com/portfolio/concert-reservation/) |
 
-Harness Launcher는 개인 공개 프로젝트입니다. 회사의 팀 공유 컨텍스트·내부 데이터·운영 인덱스는 별도 범위이며, 이 저장소의 공개 근거에 포함하지 않습니다. 대신물류의 운영 기록은 운영자가 기록한 단일 배포 관측으로, 독립 검증이나 가동률·최신성 SLA가 아닙니다.
-
-### 🌍 Open Source Fixes
-
-CLI 안정성, provider 호환성, 인증/토큰 갱신, Jira Cloud API 마이그레이션 등 실제 사용 중 마주친 문제를 고쳐 upstream에 반영했습니다.
-
-> **7 repos · 9 PRs · 9 Merged**
+대신물류의 운영 기록은 운영자가 기록한 단일 배포 관측으로, 독립 검증이나 가동률·최신성 SLA가 아닙니다.
 
 ## 🛠️ Tech Stack
 
@@ -93,31 +94,18 @@ CLI 안정성, provider 호환성, 인증/토큰 갱신, Jira Cloud API 마이�
 
 ## 🌍 Open Source Contributions
 
-### Featured PRs
+외부 공개 소프트웨어 **8개 프로젝트에 PR 32건 병합**(2026-12-14 기준). 개인 저장소와 스터디·커뮤니티 저장소는 제외했습니다. 프로젝트별 건수를 누르면 GitHub의 해당 병합 목록을 볼 수 있습니다.
 
-| Project | PR | Impact |
-|---------|----|--------|
-| [opencode](https://github.com/anomalyco/opencode) ⭐131k | [#15136](https://github.com/anomalyco/opencode/pull/15136) | macOS sidecar spawn hang 방지 |
-| [CodexBar](https://github.com/steipete/CodexBar) | [#288](https://github.com/steipete/CodexBar/pull/288) | Kiro CLI 1.24+ Q Developer format 지원 |
-| [kiro-gateway](https://github.com/jwadow/kiro-gateway) | [#22](https://github.com/jwadow/kiro-gateway/pull/22), [#23](https://github.com/jwadow/kiro-gateway/pull/23) | AWS SSO credential reload, toolResults 변환 안정화 |
-| [atlassian-skills](https://github.com/langpingxue/atlassian-skills) | [#6](https://github.com/langpingxue/atlassian-skills/pull/6), [#7](https://github.com/langpingxue/atlassian-skills/pull/7) | Jira Cloud Search API / ADF comment API v3 대응 |
-
-<details>
-<summary><b>All merged PRs</b></summary>
-
-| Project | PR | Description | Status |
-|---------|----|-------------|--------|
-| [opencode](https://github.com/anomalyco/opencode) | [#15136](https://github.com/anomalyco/opencode/pull/15136) | fix(desktop): remove interactive shell flag from sidecar spawn to prevent hang on macOS | ✅ Merged |
-| [oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) | [#2664](https://github.com/code-yeongyu/oh-my-openagent/pull/2664) | fix(shared): respect cached model context limits for Anthropic providers post-GA | ✅ Merged |
-| [CodexBar](https://github.com/steipete/CodexBar) | [#288](https://github.com/steipete/CodexBar/pull/288) | fix(kiro): support kiro-cli 1.24+ Q Developer format | ✅ Merged |
-| [kiro-gateway](https://github.com/jwadow/kiro-gateway) | [#23](https://github.com/jwadow/kiro-gateway/pull/23) | fix(converters): skip thinking tag injection when toolResults present | ✅ Merged |
-| [kiro-gateway](https://github.com/jwadow/kiro-gateway) | [#22](https://github.com/jwadow/kiro-gateway/pull/22) | fix(auth): reload SQLite credentials before AWS SSO OIDC token refresh | ✅ Merged |
-| [atlassian-skills](https://github.com/langpingxue/atlassian-skills) | [#7](https://github.com/langpingxue/atlassian-skills/pull/7) | fix: use ADF format for comments in Jira Cloud API v3 | ✅ Merged |
-| [atlassian-skills](https://github.com/langpingxue/atlassian-skills) | [#6](https://github.com/langpingxue/atlassian-skills/pull/6) | fix: migrate to new Jira Cloud search API endpoint | ✅ Merged |
-| [SuperClaude_Plugin](https://github.com/SuperClaude-Org/SuperClaude_Plugin) | [#18](https://github.com/SuperClaude-Org/SuperClaude_Plugin/pull/18) | fix: correct marketplace name in documentation | ✅ Merged |
-| [cyan](https://github.com/coralblack/cyan) | [#110](https://github.com/coralblack/cyan/pull/110) | feat: add NOT IN operator to FindOperatorComp | ✅ Merged |
-
-</details>
+| Project | Merged PRs | 대표 기여 |
+|---|---:|---|
+| [Ovis](https://github.com/ovis-sh/ovis) | [20](https://github.com/ovis-sh/ovis/pulls?q=is%3Apr+is%3Amerged+author%3Akilhyeonjun) | 터미널 패널별 `CODEX_HOME`에서 대화 기록 읽기 [#486](https://github.com/ovis-sh/ovis/pull/486) · 로컬 푸시가 정상일 때 상태 폴링 줄이기 [#2722](https://github.com/ovis-sh/ovis/pull/2722) |
+| [oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) | [4](https://github.com/code-yeongyu/oh-my-openagent/pulls?q=is%3Apr+is%3Amerged+author%3Akilhyeonjun) | Anthropic 모델별 캐시 컨텍스트 한도 반영 [#2664](https://github.com/code-yeongyu/oh-my-openagent/pull/2664) · Claude Code 모델 별칭을 사용자 지정 provider로 라우팅 [#3295](https://github.com/code-yeongyu/oh-my-openagent/pull/3295) |
+| [opencode](https://github.com/anomalyco/opencode) | [1](https://github.com/anomalyco/opencode/pulls?q=is%3Apr+is%3Amerged+author%3Akilhyeonjun) | macOS에서 데스크톱 sidecar 시작 시 멈춤 방지 [#15136](https://github.com/anomalyco/opencode/pull/15136) |
+| [CodexBar](https://github.com/steipete/CodexBar) | [1](https://github.com/steipete/CodexBar/pulls?q=is%3Apr+is%3Amerged+author%3Akilhyeonjun) | Kiro CLI의 새 Q Developer 출력 형식 지원 [#288](https://github.com/steipete/CodexBar/pull/288) |
+| [kiro-gateway](https://github.com/jwadow/kiro-gateway) | [2](https://github.com/jwadow/kiro-gateway/pulls?q=is%3Apr+is%3Amerged+author%3Akilhyeonjun) | AWS SSO 토큰 갱신 전 SQLite 자격 증명 다시 읽기 [#22](https://github.com/jwadow/kiro-gateway/pull/22) · `toolResults`가 있을 때 thinking 태그를 넣지 않아 잘못된 요청 방지 [#23](https://github.com/jwadow/kiro-gateway/pull/23) |
+| [atlassian-skills](https://github.com/langpingxue/atlassian-skills) | [2](https://github.com/langpingxue/atlassian-skills/pulls?q=is%3Apr+is%3Amerged+author%3Akilhyeonjun) | Jira Cloud의 새 JQL 검색 엔드포인트로 전환 [#6](https://github.com/langpingxue/atlassian-skills/pull/6) · API v3 댓글에 ADF 형식 적용 [#7](https://github.com/langpingxue/atlassian-skills/pull/7) |
+| [SuperClaude_Plugin](https://github.com/SuperClaude-Org/SuperClaude_Plugin) | [1](https://github.com/SuperClaude-Org/SuperClaude_Plugin/pulls?q=is%3Apr+is%3Amerged+author%3Akilhyeonjun) | 설치 문서의 마켓플레이스 이름 수정 [#18](https://github.com/SuperClaude-Org/SuperClaude_Plugin/pull/18) |
+| [cyan](https://github.com/coralblack/cyan) | [1](https://github.com/coralblack/cyan/pulls?q=is%3Apr+is%3Amerged+author%3Akilhyeonjun) | 조회 조건에 `NOT IN` 연산자 지원 추가 [#110](https://github.com/coralblack/cyan/pull/110) |
 
 ## 📅 Activities
 
