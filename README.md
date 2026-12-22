@@ -2,7 +2,7 @@
 
 **Backend Engineer · Platform Part Leader**
 
-6개 라이브 게임의 공통 백엔드를 설계·운영합니다. DB 병목·동시성·공통 패키지를 다루며, BE·FE·AI 3인 파트의 설계·검증 기준을 이끕니다.
+여러 게임이 함께 쓰는 백엔드를 설계·운영합니다. 느려지거나 멈추는 서버의 원인을 측정으로 찾고, 여러 요청이 겹쳐도 데이터가 어긋나지 않게 고칩니다.
 
 <div align="center">
 
@@ -29,9 +29,9 @@ Native Codex uses a project-scoped `CODEX_HOME` for configuration, MCP settings 
 
 ## Impact Snapshot
 
-- **운영 DB 병목:** 백필 처리량 **9.3→247건/분** — [원인 분석과 쿼리 변경](https://career.kilpenguin.com/portfolio/rds-saturation-rca/).
-- **채팅 서버 설계:** **6K msg/s 부하 시험에서 ACK p95 767.6→6.6ms** — [채널 샤딩과 원자성 경계](https://career.kilpenguin.com/portfolio/realtime-game-chat/). dev/sandbox 시험이며 라이브 트래픽 수치가 아닙니다.
-- **공통 플랫폼:** **7개 프로젝트 업그레이드 반영 약 3시간→15분** — [패키지·CI 설계와 이관 회귀](https://career.kilpenguin.com/portfolio/shared-package-ci-platform/).
+- **운영 DB 병목:** 과거 집계 복구 처리량 **약 26배** — [원인 분석과 쿼리 변경](https://career.kilpenguin.com/portfolio/rds-saturation-rca/).
+- **채팅 서버 설계:** **개발 환경 부하 시험에서 접수 응답 p95 약 99% 단축** — [채널 샤딩과 원자성 경계](https://career.kilpenguin.com/portfolio/realtime-game-chat/). 라이브 트래픽 수치가 아닙니다.
+- **공통 플랫폼:** 공통 패키지 업그레이드를 여러 프로젝트에 반영하는 시간 **약 90% 단축** — [패키지·CI 설계와 이관 회귀](https://career.kilpenguin.com/portfolio/shared-package-ci-platform/).
 
 ## Core Strengths
 
@@ -110,7 +110,7 @@ Native Codex uses a project-scoped `CODEX_HOME` for configuration, MCP settings 
 ## 📅 Activities
 
 - **[2026.04 ~ 진행중] AI 코딩 하네스 프레임워크** — 팀 공유 AI 개발 인프라, RAG/MCP/Git Hooks 기반 컨텍스트·품질 관리
-- **[2026.01 ~ 진행중] 시스템 디자인 스터디 2권** — [리포지토리](https://github.com/seungwontech/system-design-study2)
+- **[2026.01 ~ 2026.04] 시스템 디자인 스터디 2권** — [리포지토리](https://github.com/seungwontech/system-design-study2)
 - **[2025.10] Games on AWS 2025 컨퍼런스 발표** — 시간당 병렬 처리 Job 수 기준 파이프라인 용량 270배 확장 사례
 - **[2025.10 ~ 2025.12] Node.js 디자인 패턴 바이블 스터디** — [리포지토리](https://github.com/TSBM-Studio/nodejs-design-pattern-study)
 - **[2025.08 ~ 2025.10] 시스템 디자인 스터디 1권** — [리포지토리](https://github.com/jyjae/system-design-study)
