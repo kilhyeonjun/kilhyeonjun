@@ -12,7 +12,7 @@ TypeScript와 Node.js로 서버를 만드는 백엔드 엔지니어입니다. �
 |---|---|---|
 | [여러 채널의 메시지가 저장 노드 하나에 몰려 응답이 밀렸습니다](https://career.kilpenguin.com/portfolio/#c-chat) | 접수 응답 시간(p95) 약 99% 단축 | 개발 환경 부하 시험 |
 | [과거 집계를 다시 만드는 일이 데이터베이스 한계에 막혔습니다](https://career.kilpenguin.com/portfolio/#c-agg) | 처리량 약 26배 | 운영 환경 |
-| [공통 패키지를 고칠 때마다 도는 CI가 오래 걸렸습니다](https://career.kilpenguin.com/portfolio/#c-package) | CI 평균 시간 약 60% 단축 | CI 실행 시간 |
+| [공통 패키지를 고칠 때마다 도는 CI가 오래 걸렸습니다](https://career.kilpenguin.com/portfolio/#c-package) | CI 시험 평균 시간 약 60% 단축 | 나눠 돌린 시험의 실행 시간 |
 
 회사 코드는 공개할 수 없어 구조와 판단, 비율만 적었습니다.
 
